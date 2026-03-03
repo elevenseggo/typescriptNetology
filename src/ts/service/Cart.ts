@@ -22,9 +22,6 @@ export default class Cart {
     }
 
     removeItemById(id: number): void {
-        const index = this.items.findIndex(item => item.id === id);
-        if (index !== -1) {
-            this.items.splice(index, 1);
-        }
+    this.items = this.items.filter(item => item.id !== id);
     }
 }
